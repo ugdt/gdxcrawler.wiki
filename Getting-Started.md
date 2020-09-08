@@ -1,6 +1,4 @@
-# Getting Started
-
-### Programming
+# Programming
 ## General
 * Google Drive - For assets & game design docs, periodically backed up into the git repo
 ## Tools
@@ -21,9 +19,9 @@
   - task: run 
 1. run the game by clicking the play button at the top right
 
-### Art
+# Art
 ## Tools
 * Aseprite (or whatever program you use to generate png files)
-### Game Design
+# Game Design
 ## Tools
 [Tiled Map Editor](https://www.mapeditor.org/)
