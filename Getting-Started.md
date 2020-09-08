@@ -1,10 +1,12 @@
 # Programming
 ## General
-* Google Drive - For assets & game design docs, periodically backed up into the git repo
+Google Drive - For assets & game design docs, periodically backed up into the git repo
 ## Tools
-* [git](https://git-scm.com/)
-* [intellij idea](https://www.jetbrains.com/idea/download/#section=windows) - Get the community edition unless you have the github student pack.
-* [jdk 14](https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot)
+[git](https://git-scm.com/)
+
+[intellij idea](https://www.jetbrains.com/idea/download/#section=windows) - Get the community edition unless you have the github student pack.
+
+[jdk 14](https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot)
 ## Setup
 1. open intellij idea
 1. go through initial setup
@@ -21,7 +23,7 @@
 
 # Art
 ## Tools
-* Aseprite (or whatever program you use to generate png files)
+Aseprite (or whatever program you use to generate png files)
 # Game Design
 ## Tools
 [Tiled Map Editor](https://www.mapeditor.org/)
