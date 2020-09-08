@@ -4,3 +4,6 @@
 ## Setup
 
 ## Workflow
+### Programming
+### Art
+### Game Design
